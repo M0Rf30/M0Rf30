@@ -45,18 +45,18 @@ I write and package **free software**. Most of my time goes into mainline **Linu
 **Recently merged upstream**
 
 <!-- recent-prs:start -->
-- [openartifact/helm-charts#47](https://github.com/openartifact/helm-charts/pull/47) — openartifact: 0.22.1 (app 0.25.1) · <sub>2026-11-26</sub>
-- [openartifact/openartifact#525](https://github.com/openartifact/openartifact/pull/525) — fix(curation): a pypi version rule holds every spelling of the release · <sub>2026-11-26</sub>
-- [openartifact/openartifact#524](https://github.com/openartifact/openartifact/pull/524) — chore(release): 0.25.1 · <sub>2026-11-26</sub>
-- [openartifact/openartifact#513](https://github.com/openartifact/openartifact/pull/513) — feat(ai): show AI analysis results in the UI and make tags searchable · <sub>2026-11-23</sub>
-- [openartifact/openartifact#516](https://github.com/openartifact/openartifact/pull/516) — chore(deps): Go 1.27.4 builder image, Trivy 0.76.2, Grype 0.121.3, oras 1.4.0 · <sub>2026-11-23</sub>
-- [theHamdiz/mandara#212](https://github.com/theHamdiz/mandara/pull/212) — feat(i18n): add Italian · <sub>2026-11-22</sub>
+- [rivulet-kodi/plugin.video.rivulet#135](https://github.com/rivulet-kodi/plugin.video.rivulet/pull/135) — player: don't time-cap start a swarm too slow for the file · <sub>2026-11-28</sub>
+- [openartifact/helm-charts#48](https://github.com/openartifact/helm-charts/pull/48) — openartifact: 0.23.0 (app 0.26.0) · <sub>2026-11-27</sub>
+- [openartifact/openartifact#535](https://github.com/openartifact/openartifact/pull/535) — chore(release): 0.26.0 · <sub>2026-11-27</sub>
+- [openartifact/openartifact#533](https://github.com/openartifact/openartifact/pull/533) — feat(formats): Swift, CocoaPods, Pub, CRAN, Git LFS and Eclipse p2 · <sub>2026-11-27</sub>
+- [openartifact/openartifact#530](https://github.com/openartifact/openartifact/pull/530) — feat(copy): copy and move artifacts between hosted repositories · <sub>2026-11-27</sub>
+- [openartifact/openartifact#531](https://github.com/openartifact/openartifact/pull/531) — fix(ci): size the nightly fuzz batch to its timeout, fix the crashes it hid · <sub>2026-11-27</sub>
 <!-- recent-prs:end -->
 
 <div align="center">
 
 <!-- updated:start -->
-<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-11-27</sub>
+<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-11-28</sub>
 <!-- updated:end -->
 
 </div>
