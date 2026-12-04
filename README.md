@@ -45,18 +45,18 @@ I write and package **free software**. Most of my time goes into mainline **Linu
 **Recently merged upstream**
 
 <!-- recent-prs:start -->
+- [theHamdiz/mandara#278](https://github.com/theHamdiz/mandara/pull/278) — fix(network): VPN switch no longer panics in its click handler · <sub>2026-12-04</sub>
+- [scummvm/scummvm#8143](https://github.com/scummvm/scummvm/pull/8143) — COMMON: Fix RBTree move constructor leaving the source owning its nodes · <sub>2026-12-04</sub>
 - [theHamdiz/mandara#273](https://github.com/theHamdiz/mandara/pull/273) — feat(network): connect and disconnect VPNs from the Network panel · <sub>2026-12-01</sub>
 - [openartifact/openartifact#541](https://github.com/openartifact/openartifact/pull/541) — feat(mcp): copy\_artifacts and move\_artifacts tools · <sub>2026-11-30</sub>
 - [openartifact/openartifact#537](https://github.com/openartifact/openartifact/pull/537) — feat(availability): vulnerabilities from the local OSV mirror in the batch check (#471) · <sub>2026-11-28</sub>
 - [rivulet-kodi/plugin.video.rivulet#135](https://github.com/rivulet-kodi/plugin.video.rivulet/pull/135) — player: don't time-cap start a swarm too slow for the file · <sub>2026-11-28</sub>
-- [openartifact/helm-charts#48](https://github.com/openartifact/helm-charts/pull/48) — openartifact: 0.23.0 (app 0.26.0) · <sub>2026-11-27</sub>
-- [openartifact/openartifact#535](https://github.com/openartifact/openartifact/pull/535) — chore(release): 0.26.0 · <sub>2026-11-27</sub>
 <!-- recent-prs:end -->
 
 <div align="center">
 
 <!-- updated:start -->
-<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-03</sub>
+<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-04</sub>
 <!-- updated:end -->
 
 </div>
