@@ -5,6 +5,8 @@
 
 I write and package **free software**. Most of my time goes into mainline **Linux** and **Nura** (formerly postmarketOS) support for Qualcomm phones, Linux distribution tooling, and small, fast system services in **Rust** and **Go**. When something upstream breaks, I send the fix back. Over the years that has meant patches to the Linux kernel, Nura, systemd, LocalAI, ScummVM, DevilutionX and EasyEffects.
 
+<a href="https://ko-fi.com/W7W61U8IUL"><img src="https://img.shields.io/badge/Ko--fi-Support%20my%20work-ff5e5b?logo=ko-fi&logoColor=white" alt="Support my work on Ko-fi"></a>
+
 ### What I work on
 
 | Area | Highlights |
