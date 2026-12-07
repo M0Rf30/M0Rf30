@@ -49,18 +49,18 @@ I write and package **free software**. Most of my time goes into mainline **Linu
 **Recently merged upstream**
 
 <!-- recent-prs:start -->
-- [theHamdiz/mandara#278](https://github.com/theHamdiz/mandara/pull/278) — fix(network): VPN switch no longer panics in its click handler · <sub>2026-12-04</sub>
-- [scummvm/scummvm#8143](https://github.com/scummvm/scummvm/pull/8143) — COMMON: Fix RBTree move constructor leaving the source owning its nodes · <sub>2026-12-04</sub>
-- [theHamdiz/mandara#273](https://github.com/theHamdiz/mandara/pull/273) — feat(network): connect and disconnect VPNs from the Network panel · <sub>2026-12-01</sub>
-- [openartifact/openartifact#541](https://github.com/openartifact/openartifact/pull/541) — feat(mcp): copy\_artifacts and move\_artifacts tools · <sub>2026-11-30</sub>
-- [openartifact/openartifact#537](https://github.com/openartifact/openartifact/pull/537) — feat(availability): vulnerabilities from the local OSV mirror in the batch check (#471) · <sub>2026-11-28</sub>
-- [rivulet-kodi/plugin.video.rivulet#135](https://github.com/rivulet-kodi/plugin.video.rivulet/pull/135) — player: don't time-cap start a swarm too slow for the file · <sub>2026-11-28</sub>
+- [openartifact/terraform-aws-openartifact#6](https://github.com/openartifact/terraform-aws-openartifact/pull/6) — chore: release 0.4.0 for OpenArtifact 0.27.0 · <sub>2026-12-07</sub>
+- [openartifact/.github#5](https://github.com/openartifact/.github/pull/5) — docs(profile): add GitHub Actions cache storage backend · <sub>2026-12-07</sub>
+- [openartifact/openartifact-agent-plugin#36](https://github.com/openartifact/openartifact-agent-plugin/pull/36) — 0.10.0 · <sub>2026-12-07</sub>
+- [openartifact/helm-charts#50](https://github.com/openartifact/helm-charts/pull/50) — openartifact: 0.24.0 (app 0.27.0) · <sub>2026-12-07</sub>
+- [njMule/njMule#331](https://github.com/njMule/njMule/pull/331) — feat(gui): quit the desktop app with ctrl+q on windows and linux · <sub>2026-12-07</sub>
+- [njMule/njMule#332](https://github.com/njMule/njMule/pull/332) — fix(gui): give the linux window the desktop entry's app id · <sub>2026-12-07</sub>
 <!-- recent-prs:end -->
 
 <div align="center">
 
 <!-- updated:start -->
-<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-06</sub>
+<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-07</sub>
 <!-- updated:end -->
 
 </div>
