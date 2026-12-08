@@ -58,18 +58,18 @@ I write and package **free software**. Most of my time goes into mainline **Linu
 **Recently merged upstream**
 
 <!-- recent-prs:start -->
-- [openartifact/terraform-aws-openartifact#6](https://github.com/openartifact/terraform-aws-openartifact/pull/6) — chore: release 0.4.0 for OpenArtifact 0.27.0 · <sub>2026-12-07</sub>
-- [openartifact/.github#5](https://github.com/openartifact/.github/pull/5) — docs(profile): add GitHub Actions cache storage backend · <sub>2026-12-07</sub>
-- [openartifact/openartifact-agent-plugin#36](https://github.com/openartifact/openartifact-agent-plugin/pull/36) — 0.10.0 · <sub>2026-12-07</sub>
-- [openartifact/helm-charts#50](https://github.com/openartifact/helm-charts/pull/50) — openartifact: 0.24.0 (app 0.27.0) · <sub>2026-12-07</sub>
-- [njMule/njMule#331](https://github.com/njMule/njMule/pull/331) — feat(gui): quit the desktop app with ctrl+q on windows and linux · <sub>2026-12-07</sub>
-- [njMule/njMule#332](https://github.com/njMule/njMule/pull/332) — fix(gui): give the linux window the desktop entry's app id · <sub>2026-12-07</sub>
+- [openartifact/setup-oa#9](https://github.com/openartifact/setup-oa/pull/9) — chore: brand the Marketplace listing (v0.2.1) · <sub>2026-12-08</sub>
+- [openartifact/setup-oa#8](https://github.com/openartifact/setup-oa/pull/8) — chore: prepare v0.2.0 for the Marketplace · <sub>2026-12-08</sub>
+- [openartifact/terraform-aws-openartifact#7](https://github.com/openartifact/terraform-aws-openartifact/pull/7) — chore: release 0.4.1 for OpenArtifact 0.28.0 · <sub>2026-12-08</sub>
+- [openartifact/helm-charts#51](https://github.com/openartifact/helm-charts/pull/51) — openartifact: 0.25.0 (app 0.28.0) · <sub>2026-12-08</sub>
+- [openartifact/openartifact#571](https://github.com/openartifact/openartifact/pull/571) — docs: prepare the 0.28.0 release · <sub>2026-12-08</sub>
+- [openartifact/setup-oa#7](https://github.com/openartifact/setup-oa/pull/7) — test(e2e): resolve Maven and Gradle from a local mirror, not Maven Central · <sub>2026-12-08</sub>
 <!-- recent-prs:end -->
 
 <div align="center">
 
 <!-- updated:start -->
-<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-07</sub>
+<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-08</sub>
 <!-- updated:end -->
 
 </div>
