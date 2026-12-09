@@ -58,18 +58,18 @@ I write and package **free software**. Most of my time goes into mainline **Linu
 **Recently merged upstream**
 
 <!-- recent-prs:start -->
+- [openartifact/openartifact.github.io#17](https://github.com/openartifact/openartifact.github.io/pull/17) — feat(docs): serve the Chinese documentation as a locale with a language switcher · <sub>2026-12-09</sub>
+- [openartifact/openartifact#578](https://github.com/openartifact/openartifact/pull/578) — fix(web): leave the offline page out of the demo build · <sub>2026-12-09</sub>
 - [openartifact/setup-oa#9](https://github.com/openartifact/setup-oa/pull/9) — chore: brand the Marketplace listing (v0.2.1) · <sub>2026-12-08</sub>
 - [openartifact/setup-oa#8](https://github.com/openartifact/setup-oa/pull/8) — chore: prepare v0.2.0 for the Marketplace · <sub>2026-12-08</sub>
 - [openartifact/terraform-aws-openartifact#7](https://github.com/openartifact/terraform-aws-openartifact/pull/7) — chore: release 0.4.1 for OpenArtifact 0.28.0 · <sub>2026-12-08</sub>
 - [openartifact/helm-charts#51](https://github.com/openartifact/helm-charts/pull/51) — openartifact: 0.25.0 (app 0.28.0) · <sub>2026-12-08</sub>
-- [openartifact/openartifact#571](https://github.com/openartifact/openartifact/pull/571) — docs: prepare the 0.28.0 release · <sub>2026-12-08</sub>
-- [openartifact/setup-oa#7](https://github.com/openartifact/setup-oa/pull/7) — test(e2e): resolve Maven and Gradle from a local mirror, not Maven Central · <sub>2026-12-08</sub>
 <!-- recent-prs:end -->
 
 <div align="center">
 
 <!-- updated:start -->
-<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-08</sub>
+<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-09</sub>
 <!-- updated:end -->
 
 </div>
