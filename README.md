@@ -58,18 +58,18 @@ I write and package **free software**. Most of my time goes into mainline **Linu
 **Recently merged upstream**
 
 <!-- recent-prs:start -->
-- [openartifact/openartifact.github.io#17](https://github.com/openartifact/openartifact.github.io/pull/17) — feat(docs): serve the Chinese documentation as a locale with a language switcher · <sub>2026-12-09</sub>
-- [openartifact/openartifact#578](https://github.com/openartifact/openartifact/pull/578) — fix(web): leave the offline page out of the demo build · <sub>2026-12-09</sub>
-- [openartifact/setup-oa#9](https://github.com/openartifact/setup-oa/pull/9) — chore: brand the Marketplace listing (v0.2.1) · <sub>2026-12-08</sub>
-- [openartifact/setup-oa#8](https://github.com/openartifact/setup-oa/pull/8) — chore: prepare v0.2.0 for the Marketplace · <sub>2026-12-08</sub>
-- [openartifact/terraform-aws-openartifact#7](https://github.com/openartifact/terraform-aws-openartifact/pull/7) — chore: release 0.4.1 for OpenArtifact 0.28.0 · <sub>2026-12-08</sub>
-- [openartifact/helm-charts#51](https://github.com/openartifact/helm-charts/pull/51) — openartifact: 0.25.0 (app 0.28.0) · <sub>2026-12-08</sub>
+- [zed-industries/awesome-gpui#260](https://github.com/zed-industries/awesome-gpui/pull/260) — Add emporio · <sub>2026-12-10</sub>
+- [zed-industries/awesome-gpui#259](https://github.com/zed-industries/awesome-gpui/pull/259) — Add sonda · <sub>2026-12-10</sub>
+- [zed-industries/awesome-gpui#258](https://github.com/zed-industries/awesome-gpui/pull/258) — Add orf · <sub>2026-12-10</sub>
+- [zed-industries/awesome-gpui#257](https://github.com/zed-industries/awesome-gpui/pull/257) — Add aulos · <sub>2026-12-10</sub>
+- [rtyt3000/piTorrent#5](https://github.com/rtyt3000/piTorrent/pull/5) — Show magnets in the list while their metadata is being fetched · <sub>2026-12-10</sub>
+- [rtyt3000/piTorrent#3](https://github.com/rtyt3000/piTorrent/pull/3) — Fix search, queue and plugin sandbox issues · <sub>2026-12-10</sub>
 <!-- recent-prs:end -->
 
 <div align="center">
 
 <!-- updated:start -->
-<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-09</sub>
+<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-10</sub>
 <!-- updated:end -->
 
 </div>
