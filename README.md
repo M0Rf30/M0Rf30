@@ -58,18 +58,18 @@ I write and package **free software**. Most of my time goes into mainline **Linu
 **Recently merged upstream**
 
 <!-- recent-prs:start -->
-- [zed-industries/awesome-gpui#260](https://github.com/zed-industries/awesome-gpui/pull/260) — Add emporio · <sub>2026-12-10</sub>
-- [zed-industries/awesome-gpui#259](https://github.com/zed-industries/awesome-gpui/pull/259) — Add sonda · <sub>2026-12-10</sub>
-- [zed-industries/awesome-gpui#258](https://github.com/zed-industries/awesome-gpui/pull/258) — Add orf · <sub>2026-12-10</sub>
-- [zed-industries/awesome-gpui#257](https://github.com/zed-industries/awesome-gpui/pull/257) — Add aulos · <sub>2026-12-10</sub>
-- [rtyt3000/piTorrent#5](https://github.com/rtyt3000/piTorrent/pull/5) — Show magnets in the list while their metadata is being fetched · <sub>2026-12-10</sub>
-- [rtyt3000/piTorrent#3](https://github.com/rtyt3000/piTorrent/pull/3) — Fix search, queue and plugin sandbox issues · <sub>2026-12-10</sub>
+- [theHamdiz/mandara#299](https://github.com/theHamdiz/mandara/pull/299) — fix(greeter): list systemd-homed users before their home is active · <sub>2026-12-11</sub>
+- [openartifact/provider-openartifact#6](https://github.com/openartifact/provider-openartifact/pull/6) — test: end-to-end on kind · <sub>2026-12-11</sub>
+- [openartifact/provider-openartifact#5](https://github.com/openartifact/provider-openartifact/pull/5) — feat: detect secret rotation as drift · <sub>2026-12-11</sub>
+- [openartifact/provider-openartifact#4](https://github.com/openartifact/provider-openartifact/pull/4) — feat: add Project, OIDCTrustPolicy, Webhook and SSOProvider managed resources · <sub>2026-12-11</sub>
+- [openartifact/provider-openartifact#2](https://github.com/openartifact/provider-openartifact/pull/2) — ci: publish signed multi-arch packages to ghcr.io on version tags · <sub>2026-12-11</sub>
+- [openartifact/openartifact#585](https://github.com/openartifact/openartifact/pull/585) — chore: configure CodeRabbit reviews · <sub>2026-12-11</sub>
 <!-- recent-prs:end -->
 
 <div align="center">
 
 <!-- updated:start -->
-<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-10</sub>
+<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-11</sub>
 <!-- updated:end -->
 
 </div>
