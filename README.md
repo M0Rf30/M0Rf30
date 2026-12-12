@@ -58,18 +58,18 @@ I write and package **free software**. Most of my time goes into mainline **Linu
 **Recently merged upstream**
 
 <!-- recent-prs:start -->
-- [theHamdiz/mandara#299](https://github.com/theHamdiz/mandara/pull/299) — fix(greeter): list systemd-homed users before their home is active · <sub>2026-12-11</sub>
-- [openartifact/provider-openartifact#6](https://github.com/openartifact/provider-openartifact/pull/6) — test: end-to-end on kind · <sub>2026-12-11</sub>
-- [openartifact/provider-openartifact#5](https://github.com/openartifact/provider-openartifact/pull/5) — feat: detect secret rotation as drift · <sub>2026-12-11</sub>
-- [openartifact/provider-openartifact#4](https://github.com/openartifact/provider-openartifact/pull/4) — feat: add Project, OIDCTrustPolicy, Webhook and SSOProvider managed resources · <sub>2026-12-11</sub>
-- [openartifact/provider-openartifact#2](https://github.com/openartifact/provider-openartifact/pull/2) — ci: publish signed multi-arch packages to ghcr.io on version tags · <sub>2026-12-11</sub>
-- [openartifact/openartifact#585](https://github.com/openartifact/openartifact/pull/585) — chore: configure CodeRabbit reviews · <sub>2026-12-11</sub>
+- [shinycake/quill#1579](https://github.com/shinycake/quill/pull/1579) — Add an Italian interface translation · <sub>2026-12-12</sub>
+- [theHamdiz/mandara#300](https://github.com/theHamdiz/mandara/pull/300) — fix(studio): change systemd-homed users' passwords through homed · <sub>2026-12-12</sub>
+- [marin-m/SongRec#398](https://github.com/marin-m/SongRec/pull/398) — Update Italian translation · <sub>2026-12-12</sub>
+- [openartifact/provider-openartifact#8](https://github.com/openartifact/provider-openartifact/pull/8) — build: require openartifact v0.29.0 · <sub>2026-12-12</sub>
+- [openartifact/openartifact#596](https://github.com/openartifact/openartifact/pull/596) — docs: prepare the 0.29.0 release · <sub>2026-12-12</sub>
+- [openartifact/openartifact#595](https://github.com/openartifact/openartifact/pull/595) — fix(web): clear the pending refresh timer when FindingAIDetail reschedules it · <sub>2026-12-12</sub>
 <!-- recent-prs:end -->
 
 <div align="center">
 
 <!-- updated:start -->
-<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-11</sub>
+<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-12</sub>
 <!-- updated:end -->
 
 </div>
