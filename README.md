@@ -58,18 +58,18 @@ I write and package **free software**. Most of my time goes into mainline **Linu
 **Recently merged upstream**
 
 <!-- recent-prs:start -->
+- [t21dev/kitab#74](https://github.com/t21dev/kitab/pull/74) — feat(i18n): add Italian translation · <sub>2026-12-13</sub>
+- [michel/soulseek-rs#215](https://github.com/michel/soulseek-rs/pull/215) — docs(readme): add orf to projects using soulseek-rs-lib · <sub>2026-12-13</sub>
+- [zed-industries/gpui#452](https://github.com/zed-industries/gpui/pull/452) — gpui\_renderer\_wgpu: Try a Vulkan-only instance before the Vulkan and GL one · <sub>2026-12-13</sub>
+- [theHamdiz/mandara#303](https://github.com/theHamdiz/mandara/pull/303) — fix: resolve app icons shipped only at uncommon sizes · <sub>2026-12-13</sub>
+- [theHamdiz/mandara#304](https://github.com/theHamdiz/mandara/pull/304) — perf: drop the unused wallpaper root copy and idle OCR reaper · <sub>2026-12-13</sub>
 - [shinycake/quill#1579](https://github.com/shinycake/quill/pull/1579) — Add an Italian interface translation · <sub>2026-12-12</sub>
-- [theHamdiz/mandara#300](https://github.com/theHamdiz/mandara/pull/300) — fix(studio): change systemd-homed users' passwords through homed · <sub>2026-12-12</sub>
-- [marin-m/SongRec#398](https://github.com/marin-m/SongRec/pull/398) — Update Italian translation · <sub>2026-12-12</sub>
-- [openartifact/provider-openartifact#8](https://github.com/openartifact/provider-openartifact/pull/8) — build: require openartifact v0.29.0 · <sub>2026-12-12</sub>
-- [openartifact/openartifact#596](https://github.com/openartifact/openartifact/pull/596) — docs: prepare the 0.29.0 release · <sub>2026-12-12</sub>
-- [openartifact/openartifact#595](https://github.com/openartifact/openartifact/pull/595) — fix(web): clear the pending refresh timer when FindingAIDetail reschedules it · <sub>2026-12-12</sub>
 <!-- recent-prs:end -->
 
 <div align="center">
 
 <!-- updated:start -->
-<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-12</sub>
+<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-13</sub>
 <!-- updated:end -->
 
 </div>
