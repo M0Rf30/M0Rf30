@@ -58,12 +58,12 @@ I write and package **free software**. Most of my time goes into mainline **Linu
 **Recently merged upstream**
 
 <!-- recent-prs:start -->
+- [theHamdiz/mandara#319](https://github.com/theHamdiz/mandara/pull/319) — fix(network): ask for Wi-Fi, 802.1X, VPN and mobile passwords · <sub>2026-12-16</sub>
 - [michel/soulseek-rs#222](https://github.com/michel/soulseek-rs/pull/222) — fix(lib): stop mapping every String error to CompressionError · <sub>2026-12-14</sub>
 - [michel/soulseek-rs#223](https://github.com/michel/soulseek-rs/pull/223) — bench(stress): distributed children, the client's own thread count and peak memory · <sub>2026-12-14</sub>
 - [t21dev/kitab#74](https://github.com/t21dev/kitab/pull/74) — feat(i18n): add Italian translation · <sub>2026-12-13</sub>
 - [michel/soulseek-rs#215](https://github.com/michel/soulseek-rs/pull/215) — docs(readme): add orf to projects using soulseek-rs-lib · <sub>2026-12-13</sub>
 - [zed-industries/gpui#452](https://github.com/zed-industries/gpui/pull/452) — gpui\_renderer\_wgpu: Try a Vulkan-only instance before the Vulkan and GL one · <sub>2026-12-13</sub>
-- [theHamdiz/mandara#303](https://github.com/theHamdiz/mandara/pull/303) — fix: resolve app icons shipped only at uncommon sizes · <sub>2026-12-13</sub>
 <!-- recent-prs:end -->
 
 <div align="center">
