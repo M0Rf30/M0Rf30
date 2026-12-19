@@ -58,18 +58,18 @@ I write and package **free software**. Most of my time goes into mainline **Linu
 **Recently merged upstream**
 
 <!-- recent-prs:start -->
+- [theHamdiz/mandara#367](https://github.com/theHamdiz/mandara/pull/367) — fix(network): join a new Wi-Fi network through its access point · <sub>2026-12-18</sub>
 - [openartifact/openartifact#619](https://github.com/openartifact/openartifact/pull/619) — docs: document Postgres 18 to 19 upgrade, align CI and dependabot · <sub>2026-12-18</sub>
 - [rivulet-kodi/plugin.video.rivulet#145](https://github.com/rivulet-kodi/plugin.video.rivulet/pull/145) — release: 0.49.5 · <sub>2026-12-17</sub>
 - [meshcore-ita/awesome-meshcore#20](https://github.com/meshcore-ita/awesome-meshcore/pull/20) — Fix dead links · <sub>2026-12-17</sub>
 - [meshcore-ita/awesome-meshcore#19](https://github.com/meshcore-ita/awesome-meshcore/pull/19) — Remove HopRadar · <sub>2026-12-17</sub>
 - [openartifact/openartifact#618](https://github.com/openartifact/openartifact/pull/618) — ci(trivy): document the dev container's root image as a DS-0002 exception · <sub>2026-12-17</sub>
-- [openartifact/openartifact#617](https://github.com/openartifact/openartifact/pull/617) — fix(proxy): fetch an expired CRAN Archive 404 once when the upstream fails · <sub>2026-12-17</sub>
 <!-- recent-prs:end -->
 
 <div align="center">
 
 <!-- updated:start -->
-<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-18</sub>
+<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-19</sub>
 <!-- updated:end -->
 
 </div>
