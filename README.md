@@ -58,12 +58,12 @@ I write and package **free software**. Most of my time goes into mainline **Linu
 **Recently merged upstream**
 
 <!-- recent-prs:start -->
-- [rivulet-kodi/plugin.video.rivulet#156](https://github.com/rivulet-kodi/plugin.video.rivulet/pull/156) — release: 0.50.4 · <sub>2026-12-21</sub>
-- [rivulet-kodi/plugin.video.rivulet#155](https://github.com/rivulet-kodi/plugin.video.rivulet/pull/155) — release: 0.50.3 · <sub>2026-12-20</sub>
-- [rivulet-kodi/plugin.video.rivulet#154](https://github.com/rivulet-kodi/plugin.video.rivulet/pull/154) — fix(s4me): run channel play() hooks, match episodes by title, search all channels at once · <sub>2026-12-20</sub>
-- [rivulet-kodi/plugin.video.rivulet#153](https://github.com/rivulet-kodi/plugin.video.rivulet/pull/153) — release: 0.50.2 · <sub>2026-12-20</sub>
-- [rivulet-kodi/plugin.video.rivulet#152](https://github.com/rivulet-kodi/plugin.video.rivulet/pull/152) — fix(s4me): decode the request path so series streams are found · <sub>2026-12-20</sub>
-- [rivulet-kodi/plugin.video.rivulet#151](https://github.com/rivulet-kodi/plugin.video.rivulet/pull/151) — release: 0.50.1 · <sub>2026-12-20</sub>
+- [openartifact/openartifact#624](https://github.com/openartifact/openartifact/pull/624) — feat: list the direct dependents of a Maven package · <sub>2026-12-21</sub>
+- [openartifact/openartifact#623](https://github.com/openartifact/openartifact/pull/623) — feat(artifacts): show per-version downloads and the last download · <sub>2026-12-21</sub>
+- [openartifact/openartifact#622](https://github.com/openartifact/openartifact/pull/622) — fix(api): return member\_repos on group repositories · <sub>2026-12-21</sub>
+- [openartifact/openartifact#621](https://github.com/openartifact/openartifact/pull/621) — feat(web): edit permission targets and manage their assignments in the UI · <sub>2026-12-21</sub>
+- [openartifact/openartifact#620](https://github.com/openartifact/openartifact/pull/620) — feat(proxy): route only selected upstream hosts through the forward proxy · <sub>2026-12-21</sub>
+- [rivulet-kodi/plugin.video.rivulet#163](https://github.com/rivulet-kodi/plugin.video.rivulet/pull/163) — release: 0.50.5 · <sub>2026-12-21</sub>
 <!-- recent-prs:end -->
 
 <div align="center">
