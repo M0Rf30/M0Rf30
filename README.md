@@ -58,18 +58,18 @@ I write and package **free software**. Most of my time goes into mainline **Linu
 **Recently merged upstream**
 
 <!-- recent-prs:start -->
-- [openartifact/openartifact#624](https://github.com/openartifact/openartifact/pull/624) — feat: list the direct dependents of a Maven package · <sub>2026-12-21</sub>
-- [openartifact/openartifact#623](https://github.com/openartifact/openartifact/pull/623) — feat(artifacts): show per-version downloads and the last download · <sub>2026-12-21</sub>
-- [openartifact/openartifact#622](https://github.com/openartifact/openartifact/pull/622) — fix(api): return member\_repos on group repositories · <sub>2026-12-21</sub>
-- [openartifact/openartifact#621](https://github.com/openartifact/openartifact/pull/621) — feat(web): edit permission targets and manage their assignments in the UI · <sub>2026-12-21</sub>
-- [openartifact/openartifact#620](https://github.com/openartifact/openartifact/pull/620) — feat(proxy): route only selected upstream hosts through the forward proxy · <sub>2026-12-21</sub>
-- [rivulet-kodi/plugin.video.rivulet#163](https://github.com/rivulet-kodi/plugin.video.rivulet/pull/163) — release: 0.50.5 · <sub>2026-12-21</sub>
+- [openartifact/openartifact.github.io#22](https://github.com/openartifact/openartifact.github.io/pull/22) — docs: sidebar entry for the dev container page; language menu falls back for untranslated pages · <sub>2026-12-22</sub>
+- [openartifact/openartifact#660](https://github.com/openartifact/openartifact/pull/660) — docs: prepare the 0.31.0 release · <sub>2026-12-22</sub>
+- [openartifact/openartifact#658](https://github.com/openartifact/openartifact/pull/658) — fix(group): add a new Debian distribution to a group on its own · <sub>2026-12-22</sub>
+- [openartifact/openartifact#659](https://github.com/openartifact/openartifact/pull/659) — fix(curation): a composer version rule holds every spelling of the version · <sub>2026-12-22</sub>
+- [openartifact/openartifact#654](https://github.com/openartifact/openartifact/pull/654) — fix(storage): size generated metadata in the deletion queue, plural pending count · <sub>2026-12-21</sub>
+- [openartifact/openartifact#652](https://github.com/openartifact/openartifact/pull/652) — fix(security): hide findings of trashed, purged and GC'd artifacts · <sub>2026-12-21</sub>
 <!-- recent-prs:end -->
 
 <div align="center">
 
 <!-- updated:start -->
-<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-21</sub>
+<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-22</sub>
 <!-- updated:end -->
 
 </div>
