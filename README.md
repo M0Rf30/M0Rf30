@@ -58,18 +58,18 @@ I write and package **free software**. Most of my time goes into mainline **Linu
 **Recently merged upstream**
 
 <!-- recent-prs:start -->
-- [openartifact/openartifact.github.io#22](https://github.com/openartifact/openartifact.github.io/pull/22) — docs: sidebar entry for the dev container page; language menu falls back for untranslated pages · <sub>2026-12-22</sub>
-- [openartifact/openartifact#660](https://github.com/openartifact/openartifact/pull/660) — docs: prepare the 0.31.0 release · <sub>2026-12-22</sub>
-- [openartifact/openartifact#658](https://github.com/openartifact/openartifact/pull/658) — fix(group): add a new Debian distribution to a group on its own · <sub>2026-12-22</sub>
-- [openartifact/openartifact#659](https://github.com/openartifact/openartifact/pull/659) — fix(curation): a composer version rule holds every spelling of the version · <sub>2026-12-22</sub>
-- [openartifact/openartifact#654](https://github.com/openartifact/openartifact/pull/654) — fix(storage): size generated metadata in the deletion queue, plural pending count · <sub>2026-12-21</sub>
-- [openartifact/openartifact#652](https://github.com/openartifact/openartifact/pull/652) — fix(security): hide findings of trashed, purged and GC'd artifacts · <sub>2026-12-21</sub>
+- [openartifact/openartifact#690](https://github.com/openartifact/openartifact/pull/690) — fix(ci): run the whole admin API fuzz pass, bound DNS lookups of URL checks · <sub>2026-12-23</sub>
+- [theHamdiz/mandara#430](https://github.com/theHamdiz/mandara/pull/430) — fix(greeter): run a root-owned package binary as the login screen · <sub>2026-12-23</sub>
+- [openartifact/helm-charts#55](https://github.com/openartifact/helm-charts/pull/55) — openartifact: 0.27.0 (app 0.32.0) · <sub>2026-12-22</sub>
+- [openartifact/openartifact#675](https://github.com/openartifact/openartifact/pull/675) — docs: prepare the 0.32.0 release · <sub>2026-12-22</sub>
+- [openartifact/openartifact#669](https://github.com/openartifact/openartifact/pull/669) — feat(sso): configure and show group and permission mappings in the UI · <sub>2026-12-22</sub>
+- [openartifact/openartifact#667](https://github.com/openartifact/openartifact/pull/667) — feat(xbps): Void Linux XBPS repositories · <sub>2026-12-22</sub>
 <!-- recent-prs:end -->
 
 <div align="center">
 
 <!-- updated:start -->
-<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-22</sub>
+<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-23</sub>
 <!-- updated:end -->
 
 </div>
