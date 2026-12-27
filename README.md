@@ -58,18 +58,18 @@ I write and package **free software**. Most of my time goes into mainline **Linu
 **Recently merged upstream**
 
 <!-- recent-prs:start -->
+- [rivulet-kodi/rivulet-engine#116](https://github.com/rivulet-kodi/rivulet-engine/pull/116) — test(api): stop recovering a nil dereference that crashes Windows CI · <sub>2026-12-27</sub>
+- [rivulet-kodi/plugin.video.rivulet#173](https://github.com/rivulet-kodi/plugin.video.rivulet/pull/173) — chore(release): 0.51.1 · <sub>2026-12-27</sub>
+- [rivulet-kodi/rivulet-engine#115](https://github.com/rivulet-kodi/rivulet-engine/pull/115) — fix(engine): keep a bounded cache connected to its seeders · <sub>2026-12-27</sub>
+- [openartifact/openartifact#711](https://github.com/openartifact/openartifact/pull/711) — test(scanexport): retry the SARIF schema download and pin its URL · <sub>2026-12-26</sub>
+- [rivulet-kodi/rivulet-engine#114](https://github.com/rivulet-kodi/rivulet-engine/pull/114) — chore(deps): update all modules · <sub>2026-12-26</sub>
 - [openartifact/openartifact#705](https://github.com/openartifact/openartifact/pull/705) — fix(api): refuse a vulnerability scan no requested scanner supports · <sub>2026-12-25</sub>
-- [theHamdiz/mandara#434](https://github.com/theHamdiz/mandara/pull/434) — fix(greeter): refresh the login screen from a root-owned binary without the admin helper · <sub>2026-12-23</sub>
-- [openartifact/openartifact#690](https://github.com/openartifact/openartifact/pull/690) — fix(ci): run the whole admin API fuzz pass, bound DNS lookups of URL checks · <sub>2026-12-23</sub>
-- [theHamdiz/mandara#430](https://github.com/theHamdiz/mandara/pull/430) — fix(greeter): run a root-owned package binary as the login screen · <sub>2026-12-23</sub>
-- [openartifact/helm-charts#55](https://github.com/openartifact/helm-charts/pull/55) — openartifact: 0.27.0 (app 0.32.0) · <sub>2026-12-22</sub>
-- [openartifact/openartifact#675](https://github.com/openartifact/openartifact/pull/675) — docs: prepare the 0.32.0 release · <sub>2026-12-22</sub>
 <!-- recent-prs:end -->
 
 <div align="center">
 
 <!-- updated:start -->
-<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-26</sub>
+<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-27</sub>
 <!-- updated:end -->
 
 </div>
