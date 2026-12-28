@@ -58,18 +58,18 @@ I write and package **free software**. Most of my time goes into mainline **Linu
 **Recently merged upstream**
 
 <!-- recent-prs:start -->
-- [rivulet-kodi/rivulet-engine#116](https://github.com/rivulet-kodi/rivulet-engine/pull/116) — test(api): stop recovering a nil dereference that crashes Windows CI · <sub>2026-12-27</sub>
-- [rivulet-kodi/plugin.video.rivulet#173](https://github.com/rivulet-kodi/plugin.video.rivulet/pull/173) — chore(release): 0.51.1 · <sub>2026-12-27</sub>
-- [rivulet-kodi/rivulet-engine#115](https://github.com/rivulet-kodi/rivulet-engine/pull/115) — fix(engine): keep a bounded cache connected to its seeders · <sub>2026-12-27</sub>
-- [openartifact/openartifact#711](https://github.com/openartifact/openartifact/pull/711) — test(scanexport): retry the SARIF schema download and pin its URL · <sub>2026-12-26</sub>
-- [rivulet-kodi/rivulet-engine#114](https://github.com/rivulet-kodi/rivulet-engine/pull/114) — chore(deps): update all modules · <sub>2026-12-26</sub>
-- [openartifact/openartifact#705](https://github.com/openartifact/openartifact/pull/705) — fix(api): refuse a vulnerability scan no requested scanner supports · <sub>2026-12-25</sub>
+- [openartifact/openartifact#724](https://github.com/openartifact/openartifact/pull/724) — feat(security): mark and filter findings of untagged images · <sub>2026-12-28</sub>
+- [openartifact/openartifact#723](https://github.com/openartifact/openartifact/pull/723) — feat(proxy): leave blocked versions out of Maven metadata · <sub>2026-12-27</sub>
+- [openartifact/drone-openartifact#15](https://github.com/openartifact/drone-openartifact/pull/15) — build: Go 1.27.5 and oa 0.32.0 for patched stdlib CVEs · <sub>2026-12-27</sub>
+- [openartifact/setup-oa#12](https://github.com/openartifact/setup-oa/pull/12) — ci: fall back to a second Maven Central copy; hold TypeScript 7 · <sub>2026-12-27</sub>
+- [openartifact/provider-openartifact#14](https://github.com/openartifact/provider-openartifact/pull/14) — build(deps): crossplane-runtime 2.5.1; hold Kubernetes 0.38 · <sub>2026-12-27</sub>
+- [openartifact/openartifact.github.io#25](https://github.com/openartifact/openartifact.github.io/pull/25) — docs: list the xbps page in the sidebar · <sub>2026-12-27</sub>
 <!-- recent-prs:end -->
 
 <div align="center">
 
 <!-- updated:start -->
-<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-27</sub>
+<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-28</sub>
 <!-- updated:end -->
 
 </div>
