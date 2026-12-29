@@ -58,18 +58,18 @@ I write and package **free software**. Most of my time goes into mainline **Linu
 **Recently merged upstream**
 
 <!-- recent-prs:start -->
-- [openartifact/openartifact#724](https://github.com/openartifact/openartifact/pull/724) — feat(security): mark and filter findings of untagged images · <sub>2026-12-28</sub>
-- [openartifact/openartifact#723](https://github.com/openartifact/openartifact/pull/723) — feat(proxy): leave blocked versions out of Maven metadata · <sub>2026-12-27</sub>
-- [openartifact/drone-openartifact#15](https://github.com/openartifact/drone-openartifact/pull/15) — build: Go 1.27.5 and oa 0.32.0 for patched stdlib CVEs · <sub>2026-12-27</sub>
-- [openartifact/setup-oa#12](https://github.com/openartifact/setup-oa/pull/12) — ci: fall back to a second Maven Central copy; hold TypeScript 7 · <sub>2026-12-27</sub>
-- [openartifact/provider-openartifact#14](https://github.com/openartifact/provider-openartifact/pull/14) — build(deps): crossplane-runtime 2.5.1; hold Kubernetes 0.38 · <sub>2026-12-27</sub>
-- [openartifact/openartifact.github.io#25](https://github.com/openartifact/openartifact.github.io/pull/25) — docs: list the xbps page in the sidebar · <sub>2026-12-27</sub>
+- [rivulet-kodi/plugin.video.rivulet#176](https://github.com/rivulet-kodi/plugin.video.rivulet/pull/176) — chore(release): 0.52.0 · <sub>2026-12-29</sub>
+- [rivulet-kodi/plugin.video.rivulet#175](https://github.com/rivulet-kodi/plugin.video.rivulet/pull/175) — feat(player): identify movies and episodes for the Trakt add-on · <sub>2026-12-29</sub>
+- [openartifact/openartifact#733](https://github.com/openartifact/openartifact/pull/733) — feat(maven): show declared dependents of a package version · <sub>2026-12-29</sub>
+- [openartifact/openartifact#731](https://github.com/openartifact/openartifact/pull/731) — feat(bundles): push sealed release bundles to Dependency-Track · <sub>2026-12-29</sub>
+- [openartifact/openartifact#732](https://github.com/openartifact/openartifact/pull/732) — feat(npm): answer npm audit from the OSV mirror · <sub>2026-12-29</sub>
+- [openartifact/openartifact#729](https://github.com/openartifact/openartifact/pull/729) — feat(cleanup): keep recently downloaded versions · <sub>2026-12-29</sub>
 <!-- recent-prs:end -->
 
 <div align="center">
 
 <!-- updated:start -->
-<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-28</sub>
+<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-29</sub>
 <!-- updated:end -->
 
 </div>
