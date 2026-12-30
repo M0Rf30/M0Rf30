@@ -58,18 +58,18 @@ I write and package **free software**. Most of my time goes into mainline **Linu
 **Recently merged upstream**
 
 <!-- recent-prs:start -->
-- [rivulet-kodi/plugin.video.rivulet#176](https://github.com/rivulet-kodi/plugin.video.rivulet/pull/176) — chore(release): 0.52.0 · <sub>2026-12-29</sub>
-- [rivulet-kodi/plugin.video.rivulet#175](https://github.com/rivulet-kodi/plugin.video.rivulet/pull/175) — feat(player): identify movies and episodes for the Trakt add-on · <sub>2026-12-29</sub>
-- [openartifact/openartifact#733](https://github.com/openartifact/openartifact/pull/733) — feat(maven): show declared dependents of a package version · <sub>2026-12-29</sub>
-- [openartifact/openartifact#731](https://github.com/openartifact/openartifact/pull/731) — feat(bundles): push sealed release bundles to Dependency-Track · <sub>2026-12-29</sub>
-- [openartifact/openartifact#732](https://github.com/openartifact/openartifact/pull/732) — feat(npm): answer npm audit from the OSV mirror · <sub>2026-12-29</sub>
-- [openartifact/openartifact#729](https://github.com/openartifact/openartifact/pull/729) — feat(cleanup): keep recently downloaded versions · <sub>2026-12-29</sub>
+- [openartifact/openartifact#901](https://github.com/openartifact/openartifact/pull/901) — refactor(proxy): split the verification out of store · <sub>2026-12-30</sub>
+- [konflux-ci/konflux-ci#9967](https://github.com/konflux-ci/konflux-ci/pull/9967) — feat(operator): add stable metrics label to managed ServiceMonitors · <sub>2026-12-30</sub>
+- [openartifact/openartifact#804](https://github.com/openartifact/openartifact/pull/804) — fix: release immutability, token revocation, signed sidecars, input limits and feed imports · <sub>2026-12-30</sub>
+- [openartifact/openartifact#803](https://github.com/openartifact/openartifact/pull/803) — fix: complete backups of policies and quarantines, exact RPM versions in SBOM findings, signature evaluation · <sub>2026-12-30</sub>
+- [openartifact/openartifact#805](https://github.com/openartifact/openartifact/pull/805) — fix: web load handling, import and apply accuracy, release tags and example defaults · <sub>2026-12-30</sub>
+- [openartifact/openartifact#802](https://github.com/openartifact/openartifact/pull/802) — fix: bound YAML decoding, serve wrapped Terraform modules, apply proxy rules to cached content · <sub>2026-12-30</sub>
 <!-- recent-prs:end -->
 
 <div align="center">
 
 <!-- updated:start -->
-<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-29</sub>
+<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-30</sub>
 <!-- updated:end -->
 
 </div>
