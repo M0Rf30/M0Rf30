@@ -58,18 +58,18 @@ I write and package **free software**. Most of my time goes into mainline **Linu
 **Recently merged upstream**
 
 <!-- recent-prs:start -->
-- [openartifact/openartifact#901](https://github.com/openartifact/openartifact/pull/901) — refactor(proxy): split the verification out of store · <sub>2026-12-30</sub>
-- [konflux-ci/konflux-ci#9967](https://github.com/konflux-ci/konflux-ci/pull/9967) — feat(operator): add stable metrics label to managed ServiceMonitors · <sub>2026-12-30</sub>
-- [openartifact/openartifact#804](https://github.com/openartifact/openartifact/pull/804) — fix: release immutability, token revocation, signed sidecars, input limits and feed imports · <sub>2026-12-30</sub>
-- [openartifact/openartifact#803](https://github.com/openartifact/openartifact/pull/803) — fix: complete backups of policies and quarantines, exact RPM versions in SBOM findings, signature evaluation · <sub>2026-12-30</sub>
-- [openartifact/openartifact#805](https://github.com/openartifact/openartifact/pull/805) — fix: web load handling, import and apply accuracy, release tags and example defaults · <sub>2026-12-30</sub>
-- [openartifact/openartifact#802](https://github.com/openartifact/openartifact/pull/802) — fix: bound YAML decoding, serve wrapped Terraform modules, apply proxy rules to cached content · <sub>2026-12-30</sub>
+- [openartifact/openartifact#915](https://github.com/openartifact/openartifact/pull/915) — docs: prepare the 0.34.0 release · <sub>2026-12-31</sub>
+- [zed-industries/gpui#1235](https://github.com/zed-industries/gpui/pull/1235) — gpui\_platform\_linux: Stop key repeat when the focused Wayland window closes · <sub>2026-12-31</sub>
+- [openartifact/openartifact#910](https://github.com/openartifact/openartifact/pull/910) — fix: small fixes before 0.34.0 · <sub>2026-12-31</sub>
+- [openartifact/openartifact#907](https://github.com/openartifact/openartifact/pull/907) — fix(web): leave an empty later page of the AI analysis history · <sub>2026-12-31</sub>
+- [openartifact/openartifact#904](https://github.com/openartifact/openartifact/pull/904) — fix: consistent access checks and license policies · <sub>2026-12-30</sub>
+- [openartifact/openartifact#903](https://github.com/openartifact/openartifact/pull/903) — fix(api): tighter scopes and limits, and consistent settings · <sub>2026-12-30</sub>
 <!-- recent-prs:end -->
 
 <div align="center">
 
 <!-- updated:start -->
-<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-30</sub>
+<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-31</sub>
 <!-- updated:end -->
 
 </div>
