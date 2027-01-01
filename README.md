@@ -58,18 +58,18 @@ I write and package **free software**. Most of my time goes into mainline **Linu
 **Recently merged upstream**
 
 <!-- recent-prs:start -->
+- [openartifact/openartifact#1006](https://github.com/openartifact/openartifact/pull/1006) — build(deps): update web build tools with open advisories · <sub>2026-12-31</sub>
+- [openartifact/openartifact#1005](https://github.com/openartifact/openartifact/pull/1005) — test(storage): answer the HEAD of a gzip object without a length · <sub>2026-12-31</sub>
+- [openartifact/openartifact#1004](https://github.com/openartifact/openartifact/pull/1004) — fix: stored encodings, document slots, NuGet age and forced password change; prepare 0.34.1 · <sub>2026-12-31</sub>
+- [meshcore-ita/awesome-meshcore#31](https://github.com/meshcore-ita/awesome-meshcore/pull/31) — Fix dead links · <sub>2026-12-31</sub>
 - [openartifact/openartifact#915](https://github.com/openartifact/openartifact/pull/915) — docs: prepare the 0.34.0 release · <sub>2026-12-31</sub>
 - [zed-industries/gpui#1235](https://github.com/zed-industries/gpui/pull/1235) — gpui\_platform\_linux: Stop key repeat when the focused Wayland window closes · <sub>2026-12-31</sub>
-- [openartifact/openartifact#910](https://github.com/openartifact/openartifact/pull/910) — fix: small fixes before 0.34.0 · <sub>2026-12-31</sub>
-- [openartifact/openartifact#907](https://github.com/openartifact/openartifact/pull/907) — fix(web): leave an empty later page of the AI analysis history · <sub>2026-12-31</sub>
-- [openartifact/openartifact#904](https://github.com/openartifact/openartifact/pull/904) — fix: consistent access checks and license policies · <sub>2026-12-30</sub>
-- [openartifact/openartifact#903](https://github.com/openartifact/openartifact/pull/903) — fix(api): tighter scopes and limits, and consistent settings · <sub>2026-12-30</sub>
 <!-- recent-prs:end -->
 
 <div align="center">
 
 <!-- updated:start -->
-<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2026-12-31</sub>
+<sub>Cards regenerated daily by <a href=".github/workflows/metrics.yml">a GitHub Actions workflow</a> · last run 2027-01-01</sub>
 <!-- updated:end -->
 
 </div>
